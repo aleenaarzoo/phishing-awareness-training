@@ -1,23 +1,23 @@
-# 🛡️ Phishing Awareness Training
+#  Phishing Awareness Training
 
 > A cybersecurity awareness project completed as part of my **CodeAlpha Cyber Security Internship**.
 
-## 📖 Project Overview
+##  Project Overview
 
 Phishing is one of the most common cyber threats used to steal sensitive information such as usernames, passwords, and financial data. This project aims to educate users about phishing attacks and promote safe online practices.
 
-## 🎯 Objectives
+## Objectives
 
 * Understand what phishing is.
 * Learn how phishing attacks work.
 * Identify phishing emails and fake websites.
 * Follow best practices to stay safe online.
 
-## 📹 Project Demonstration
+##  Project Demonstration
 
 This repository includes an explainer video created to spread awareness about phishing attacks and cybersecurity best practices.
 
-## 🛠️ Skills Gained
+## Skills Gained
 
 * Cyber Security Awareness
 * Phishing Detection
@@ -25,11 +25,11 @@ This repository includes an explainer video created to spread awareness about ph
 * Research & Analysis
 * Technical Communication
 
-## 🚀 Internship
+## Internship
 
 This project was completed during my **Cyber Security Internship at CodeAlpha**.
 
-## 👩‍💻 Author
+##  Author
 
 **Aleena Arzoo**
 
@@ -37,4 +37,4 @@ Cyber Security Enthusiast | Learning Ethical Hacking & Information Security
 
 ---
 
-⭐ If you found this project helpful, feel free to star this repository.
+If you found this project helpful, feel free to star this repository.
