@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="thumbnail.png" alt="Phishing Awareness Training" width="800"/>
+</p>
 #  Phishing Awareness Training
 
 > A cybersecurity awareness project completed as part of my **CodeAlpha Cyber Security Internship**.
